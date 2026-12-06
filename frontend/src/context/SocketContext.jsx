@@ -21,7 +21,8 @@ export function SocketProvider({ children }) {
     }
 
     const token = getMemoryAuthToken();
-    const instance = io('/', {
+    const socketUrl = (import.meta.env.VITE_BACKEND_URL || '').replace(/\/$/, '') || '/';
+    const instance = io(socketUrl, {
       withCredentials: true,
       auth: token ? { token } : undefined,
       transports: ['websocket', 'polling'],
