@@ -1,0 +1,6 @@
+{
+  "name": "VisioMeet AI",
+  "description": "Intelligent video conferencing platform for educators and students with real-time AI visual diagram assistance.",
+  "requestFramePermissions": ["camera", "microphone", "display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
